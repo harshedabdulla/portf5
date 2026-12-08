@@ -10,12 +10,6 @@ const Hero = () => {
         
         <div className='flex justify-center relative my-12 z-10'>
             <div className='max-w-[80vw] w-full flex flex-col items-start justify-center relative px-4 md:px-10'>
-                {/* Structural Metadata (Left) */}
-                <div className="absolute -left-4 lg:-left-12 top-0 h-full flex flex-col justify-between py-8 opacity-40 font-mono text-[10px] hidden lg:flex">
-                  <span className="-rotate-90 origin-left whitespace-nowrap">p. 001</span>
-                  <span className="-rotate-90 origin-left whitespace-nowrap">Vol. 1 / 2026</span>
-                </div>
-
                 <h1 className='text-left text-6xl md:text-[100px] lg:text-[130px] font-bold tracking-tighter text-white mb-4 leading-[0.9] uppercase flex flex-col'>
                   <span>HARSHED</span>
                   <span className="font-serif italic font-light lowercase text-neutral-400 mt-2">abdulla.</span>
@@ -26,8 +20,12 @@ const Hero = () => {
                     / Blockchain & Smart Contract Engineer
                 </h2>
                 
-                <p className='text-left mb-10 text-neutral-400 text-sm md:text-base max-w-xl font-light'>
-                  Building secure, scalable Web3 infrastructure. Focusing on EVM smart contracts, Rust actor models, and Account Abstraction (ERC-4337).
+                <p className='text-left mb-4 text-neutral-300 text-sm md:text-base max-w-xl font-light'>
+                  About two years shipping blockchain systems: reserve-backed token issuance on Polygon, ERC-4337 smart accounts with passkeys and paymasters, and Rust/Wasm on the Internet Computer.
+                </p>
+                <p className='text-left mb-10 font-mono text-[11px] md:text-xs uppercase tracking-widest text-emerald-400/80 flex items-center gap-3'>
+                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
+                  Open to remote roles · IST (UTC+5:30)
                 </p>
                 
                 <div className="flex flex-col sm:flex-row gap-4 items-start justify-start">

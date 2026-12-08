@@ -19,11 +19,14 @@ const Experience = () => {
               className='h-full w-full'>
               <div className='flex flex-col lg:flex-row items-start p-6 lg:p-8 h-full w-full'>
               
-                <img src={card.thumbnail} alt={card.title} className='w-20 md:w-24 lg:w-28 mb-6 lg:mb-0 grayscale opacity-80' />
+                <img src={card.thumbnail} alt={card.company} className='w-20 md:w-24 lg:w-28 mb-6 lg:mb-0 grayscale opacity-80' />
                 
                 <div className='lg:ms-8 flex flex-col justify-center w-full'>
                   <div className='flex justify-between items-start mb-2'>
-                    <h2 className='text-xl md:text-2xl font-bold text-white'>{card.title}</h2>
+                    <div>
+                      <h2 className='text-xl md:text-2xl font-bold text-white'>{card.title}</h2>
+                      <p className='text-neutral-300 text-sm md:text-base mt-1'>{card.company}</p>
+                    </div>
                     <p className='font-mono text-[10px] md:text-xs text-zinc-400 bg-black/40 backdrop-blur-md px-2 py-1 rounded border border-neutral-700/50'>{card.time}</p>
                   </div>
                   <p className='text-neutral-400 font-light text-sm md:text-base leading-relaxed mt-2'>{card.desc}</p>

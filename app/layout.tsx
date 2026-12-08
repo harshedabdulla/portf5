@@ -20,8 +20,8 @@ const jetbrains = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Harshed's Portfolio",
-  description: "Harshed's Portfolio Website built with Next.js and Tailwind CSS with TypeScript and ESLint support. It showcases my projects and blog posts. It also has a dark mode. 🌙",
+  title: "Harshed Abdulla · Blockchain engineer (ERC-4337, tokenization, Rust)",
+  description: "Blockchain engineer with about two years across EVM and Rust: reserve-backed token issuance on Polygon, ERC-4337 smart accounts with passkeys, and Rust/Wasm on ICP. ETHIndia 2024 Arkane track winner. Open to remote roles.",
 };
 
 export default function RootLayout({

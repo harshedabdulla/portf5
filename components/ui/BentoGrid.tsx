@@ -158,7 +158,7 @@ export const BentoGridItem = ({
               </div>
 
               <FrameButton
-                title={copied ? "Email Copied!" : "Copy Address"}
+                title={copied ? "Email copied!" : "Copy my email"}
                 icon={<IoCopyOutline />}
                 position="left"
                 handleClick={handleCopy}

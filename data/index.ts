@@ -8,7 +8,7 @@ export const navItems = [
 export const gridItems = [
   {
     id: 1,
-    title: "Engineering secure and scalable smart contracts, focusing on DeFi protocols.",
+    title: "Secure smart contracts for tokenization, account abstraction and DeFi.",
     description: "",
     className: "lg:col-span-3 md:col-span-6 md:row-span-4 lg:min-h-[60vh]",
     imgClassName: "w-full h-full opacity-50 grayscale",
@@ -18,7 +18,7 @@ export const gridItems = [
   },
   {
     id: 2,
-    title: "Globally accessible, asynchronous communication.",
+    title: "Remote-ready: async, written-first, based in Kerala (IST).",
     description: "",
     className: "lg:col-span-2 md:col-span-3 md:row-span-2",
     imgClassName: "",
@@ -29,7 +29,7 @@ export const gridItems = [
   {
     id: 3,
     title: "My tech stack",
-    description: "Always learning and adapting",
+    description: "What I ship with",
     className: "lg:col-span-2 md:col-span-3 md:row-span-2",
     imgClassName: "",
     titleClassName: "justify-center text-neutral-100",
@@ -38,7 +38,7 @@ export const gridItems = [
   },
   {
     id: 4,
-    title: "Blockchain engineer focusing on EVM security and Rust.",
+    title: "Two years in blockchain: Kireap and Elna.ai.",
     description: "",
     className: "lg:col-span-2 md:col-span-3 md:row-span-1",
     imgClassName: "",
@@ -58,7 +58,7 @@ export const gridItems = [
   },
   {
     id: 6,
-    title: "Do you want to start a project together?",
+    title: "Hiring for a remote blockchain role?",
     description: "",
     className: "lg:col-span-2 md:col-span-3 md:row-span-1",
     imgClassName: "",
@@ -72,7 +72,8 @@ export const projects = [
   {
     id: 0,
     title: "MEVA Protocol",
-    des: "MEV capture and redistribution protocol. Custom tax bots and decentralized reward systems.",
+    featured: true,
+    des: "Taxes MEV extraction and pays it back to the users who got sandwiched or front-run. Solidity contracts verified on Sepolia, custom tax bots and a live demo.",
     img: "https://images.unsplash.com/photo-1569242715508-2b2c16003a4a?q=80&w=800&auto=format&fit=crop",
     iconLists: ["/re.svg", "/tail.svg", "/solana.svg"],
     link: "https://github.com/harshedabdulla/meva",
@@ -80,18 +81,27 @@ export const projects = [
   {
     id: 1,
     title: "SME Lending Protocol",
-    des: "DAO-governed lending contracts for undercollateralized DeFi Lending with on-chain credit scoring and automated liquidation logic.",
+    featured: true,
+    des: "Prism Finance: DAO-governed, undercollateralized lending for small businesses, with on-chain credit scoring, variable interest curves and automated liquidations. Solidity + Hardhat, Fastify API, React front end.",
     img: "https://images.unsplash.com/photo-1765924311382-fa60a7461050?q=80&w=800&auto=format&fit=crop",
     iconLists: ["/re.svg", "/tail.svg"],
-    link: "https://github.com/harshedabdulla",
+    link: "https://github.com/harshedabdulla/sme-lending-protocol",
+  },
+  {
+    id: 6,
+    title: "Wallet Watcher",
+    des: "A custody backend slice: deterministic HD wallets (BIP-44), balance tracking on Sepolia, and an EIP-1559 withdrawal builder behind a Fastify API. Hexagonal design, tested with in-memory fakes.",
+    img: "https://images.unsplash.com/photo-1759083937558-e81d4e949a4d?q=80&w=800&auto=format&fit=crop",
+    iconLists: ["/ts.svg", "/nodejs.svg", "/dock.svg"],
+    link: "https://github.com/harshedabdulla/wallet-watcher",
   },
   {
     id: 2,
     title: "Consensus Sentry",
-    des: "Decentralized governance system in Rust with proposal/voting mechanics and cryptographic verification on ICP.",
+    des: "Verifiable infrastructure for AI guardrails: every refusal or edit carries a signed record of which rule applied, who wrote it and which version ran, so anyone can audit it.",
     img: "https://images.unsplash.com/photo-1772005043749-4264ab66dd7e?q=80&w=800&auto=format&fit=crop",
     iconLists: ["/icp.png", "/re.svg", "/tail.svg", "/nodejs.svg"],
-    link: "https://github.com/harshedabdulla",
+    link: "https://github.com/harshedabdulla/consensus-sentry",
   },
   {
     id: 3,
@@ -100,14 +110,6 @@ export const projects = [
     img: "https://images.unsplash.com/photo-1767917120465-958510143c16?q=80&w=800&auto=format&fit=crop",
     iconLists: ["/re.svg", "/tail.svg", "/dock.svg", "/cloud.svg", "/lambda.svg", "/gpt.svg"],
     link: "https://intel-hack.pages.dev",
-  },
-  {
-    id: 4,
-    title: "Bloggy",
-    des: "Decentralized blogging application built on the Internet Computer (ICP) platform.",
-    img: "https://images.unsplash.com/photo-1759083937558-e81d4e949a4d?q=80&w=800&auto=format&fit=crop",
-    iconLists: ["/re.svg", "/bootstrap.svg", "/icp.png", "/artemis.png", "/plug.png"],
-    link: "https://dybl3-uyaaa-aaaal-qjfuq-cai.icp0.io",
   },
   {
     id: 5,
@@ -121,24 +123,29 @@ export const projects = [
 
 export const testimonials = [
   {
-    quote: "Arkane Track Winner - Developed an innovative Web3 solution highlighting advanced blockchain mechanics.",
+    quote: "Won the Arkane track at ETHIndia.",
     name: "ETHIndia • 2024",
-    title: "Hackathon Winner",
+    title: "Track winner",
   },
   {
-    quote: "2nd Prize Winner - Built an AI-based DApp using the Internet Computer Protocol and Rust.",
-    name: "Elna.ai DeAI Hackathon",
-    title: "Top Finalist",
+    quote: "Built an AI dApp on the Internet Computer in Rust.",
+    name: "Elna.ai DeAI Hackathon • 2024",
+    title: "2nd prize",
   },
   {
-    quote: "1st Place Winner - Secured first place out of hundreds of participants for building a high-impact application.",
-    name: "BeachHack 5",
-    title: "Grand Prize Winner",
+    quote: "First place overall.",
+    name: "BeachHack 5 • 2022",
+    title: "1st prize",
   },
   {
-    quote: "Runner up - Leveraged Intel's AI tools to build high-performance, intelligent applications.",
-    name: "Intel oneAPI Hackathon",
-    title: "Runner up",
+    quote: "Built with Intel's oneAPI AI toolkits.",
+    name: "Intel oneAPI Hackathon • 2023",
+    title: "Runner-up",
+  },
+  {
+    quote: "Second place.",
+    name: "TCS Hackathon • 2022",
+    title: "2nd prize",
   },
 ];
 
@@ -173,14 +180,16 @@ export const workExperience = [
   {
     id: 1,
     title: "Blockchain Developer",
-    desc: "Designed and deployed ERC-20 token contracts on Polygon, engineered ERC-4337 wallet integration layer, and architected traceability systems on Hyperledger Fabric. Developed Fastify/Node.js backend services connecting on-chain states.",
-    time: "Apr 2025 - Present",
+    company: "Kireap · on-site",
+    desc: "Reserve-backed ERC-20 issuance on Polygon with admin mint/burn and compliance-aware supply. Token distribution engine with vesting and batch claims. ERC-4337 wallet layer: WebAuthn smart accounts, session keys, paymaster and gasless flows. Hyperledger Fabric traceability on AWS EKS, plus Fastify/Node.js services.",
+    time: "Apr 2025 - Dec 2026",
     className: "md:col-span-2",
     thumbnail: "/kireap.png",
   },
   {
     id: 2,
     title: "Rust Developer",
+    company: "Elna.ai · remote",
     desc: "Migrated canister backend from Motoko to Rust/Wasm on Internet Computer, optimizing cryptographic serialization and stable memory management. Reduced memory footprint by 30%.",
     time: "Jan 2025 - Mar 2025",
     className: "md:col-span-2",
@@ -189,6 +198,7 @@ export const workExperience = [
   {
     id: 3,
     title: "Blockchain Developer Intern",
+    company: "Elna.ai · remote",
     desc: "Built dApp on Internet Computer with wallet-based authentication, on-chain content storage via certified asset canisters, and decentralized access control.",
     time: "Jun 2024 - Aug 2024",
     className: "md:col-span-2",
@@ -199,16 +209,19 @@ export const workExperience = [
 export const socialMedia = [
   {
     id: 1,
+    name: "GitHub",
     img: "/git.svg",
     link: "https://github.com/harshedabdulla"
   },
   {
     id: 2,
+    name: "X",
     img: "/twit.svg",
     link: "https://twitter.com/harshedabdulla"
   },
   {
     id: 3,
+    name: "LinkedIn",
     img: "/link.svg",
     link: "https://www.linkedin.com/in/harshed-abdulla/"
   },

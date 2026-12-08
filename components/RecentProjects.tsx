@@ -14,7 +14,7 @@ const RecentProjects = () => {
         </h1>
         
         <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 px-4'>
-            {projects.map(({id, title, des, img, iconLists, link}) => (
+            {projects.map(({id, title, des, img, iconLists, link, featured}) => (
                 <a href={link} key={id} target="_blank" rel="noopener noreferrer" className='group block h-full'>
                     <SpotlightCard className='h-full'>
                       <div className='flex flex-col h-full p-6 lg:p-8'>
@@ -30,8 +30,9 @@ const RecentProjects = () => {
                         
                         {/* Content */}
                         <div className='flex items-center justify-between mb-4'>
-                            <h2 className='font-bold text-xl md:text-2xl text-white'>
+                            <h2 className='font-bold text-xl md:text-2xl text-white flex items-center gap-3'>
                                 {title}
+                                {featured && <span className='font-mono text-[10px] uppercase tracking-widest text-emerald-400/90 border border-emerald-400/30 px-2 py-0.5'>Featured</span>}
                             </h2>
                             <FaArrowRight className='text-neutral-600 group-hover:text-white transition-all duration-300 transform group-hover:-rotate-45' />
                         </div>
@@ -57,7 +58,7 @@ const RecentProjects = () => {
                                 ))}
                             </div>
                             <span className="text-xs font-mono text-neutral-500 group-hover:text-neutral-300 transition-colors">
-                                View Repository
+                                {link.includes("github.com") ? "View repository" : "Live demo"}
                             </span>
                         </div>
                       </div>

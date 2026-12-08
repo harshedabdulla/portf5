@@ -7,13 +7,13 @@ const Footer = () => {
     <footer className="w-full max-w-7xl mx-auto pt-20 pb-10 px-4 border-t border-neutral-900 mt-20" id="contact">
       <div className="flex flex-col items-center">
         <h1 className="text-3xl md:text-5xl font-bold text-center text-white lg:max-w-[45vw] mb-6 drop-shadow-lg">
-          Ready to scale <br />your {" "}
+          Hiring for a <br />remote {" "}
           <span className="text-neutral-300 italic font-serif">
-            digital protocol?
+            blockchain role?
           </span>
         </h1>
         <p className="text-neutral-400 font-light text-center mb-10 max-w-lg">
-          Reach out today and let&apos;s discuss how I can help architect and build your decentralized applications.
+          I&apos;m open to remote roles in smart contracts, account abstraction and tokenization. Email is the fastest way to reach me.
         </p>
         <a href="mailto:harshed2004@gmail.com" className="mb-20">
           <MagicButton
@@ -32,10 +32,12 @@ const Footer = () => {
 
         <div className="flex items-center gap-4">
           {socialMedia.map((info) => (
-            <a key={info.id} href={info.link} target="_blank" rel="noreferrer" className="w-10 h-10 flex justify-center items-center bg-black/60 backdrop-blur-md rounded-none border border-neutral-800/80 hover:border-neutral-500 hover:bg-black/80 transition-all duration-300">
-                <img src={info.img} alt="social icon" width={18} height={18} className="opacity-70 hover:opacity-100 transition-opacity" />
+            <a key={info.id} href={info.link} target="_blank" rel="noreferrer" className="h-10 px-3 flex gap-2 justify-center items-center bg-black/60 backdrop-blur-md rounded-none border border-neutral-800/80 hover:border-neutral-500 hover:bg-black/80 transition-all duration-300 text-neutral-400 hover:text-white text-xs font-mono">
+                <img src={info.img} alt="" width={16} height={16} className="opacity-70" />
+                {info.name}
             </a>
           ))}
+          <a href="/resume.pdf" target="_blank" rel="noreferrer" className="h-10 px-3 flex items-center border border-neutral-800/80 hover:border-neutral-500 text-neutral-400 hover:text-white text-xs font-mono transition-all duration-300">Resume</a>
         </div>
       </div>
     </footer>

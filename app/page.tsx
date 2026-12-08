@@ -4,7 +4,6 @@ import RecentProjects from "@/components/RecentProjects";
 import Clients from "@/components/Clients";
 import { DirectoryNav } from "@/components/ui/DirectoryNav";
 import { navItems } from "@/data";
-import { LoadingScreen } from "@/components/ui/LoadingScreen";
 import { CinematicReveal } from "@/components/ui/CinematicReveal";
 import { CinematicMarquee } from "@/components/ui/CinematicMarquee";
 import Experience from "@/components/Experience";
@@ -15,7 +14,6 @@ import { AmbientMesh } from "@/components/ui/AmbientMesh";
 export default function Home() {
   return (
     <main className="relative bg-black flex justify-center items-center flex-col overflow-clip mx-auto sm:px-10 px-5">
-      <LoadingScreen />
       <AmbientMesh />
       <div className="max-w-7xl w-full relative z-10 pt-24">
         <DirectoryNav 
@@ -23,7 +21,7 @@ export default function Home() {
         />
         <Hero />
         
-        <CinematicMarquee text="RUST • SOLIDITY • ZK-STARK • ICP • " speed={20} />
+        <CinematicMarquee text="SOLIDITY • RUST • ERC-4337 • FOUNDRY • TOKENIZATION • ICP • " speed={20} />
         
         <CinematicReveal delay={0.2}>
           <Grid />
