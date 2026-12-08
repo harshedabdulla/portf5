@@ -72,6 +72,8 @@ export const projects = [
   {
     id: 0,
     title: "MEVA Protocol",
+    year: "2026",
+    meta: "Solidity · TypeScript · MEV bots · Sepolia",
     featured: true,
     des: "Taxes MEV extraction and pays it back to the users who got sandwiched or front-run. Solidity contracts verified on Sepolia, custom tax bots and a live demo.",
     img: "https://images.unsplash.com/photo-1569242715508-2b2c16003a4a?q=80&w=800&auto=format&fit=crop",
@@ -81,6 +83,8 @@ export const projects = [
   {
     id: 1,
     title: "SME Lending Protocol",
+    year: "2025",
+    meta: "Solidity · Hardhat · Fastify · React",
     featured: true,
     des: "Prism Finance: DAO-governed, undercollateralized lending for small businesses, with on-chain credit scoring, variable interest curves and automated liquidations. Solidity + Hardhat, Fastify API, React front end.",
     img: "https://images.unsplash.com/photo-1765924311382-fa60a7461050?q=80&w=800&auto=format&fit=crop",
@@ -90,6 +94,8 @@ export const projects = [
   {
     id: 6,
     title: "Wallet Watcher",
+    year: "2026",
+    meta: "TypeScript · ethers v6 · Fastify · PostgreSQL",
     des: "A custody backend slice: deterministic HD wallets (BIP-44), balance tracking on Sepolia, and an EIP-1559 withdrawal builder behind a Fastify API. Hexagonal design, tested with in-memory fakes.",
     img: "https://images.unsplash.com/photo-1759083937558-e81d4e949a4d?q=80&w=800&auto=format&fit=crop",
     iconLists: ["/ts.svg", "/nodejs.svg", "/dock.svg"],
@@ -98,6 +104,8 @@ export const projects = [
   {
     id: 2,
     title: "Consensus Sentry",
+    year: "2024",
+    meta: "Rust · Python · TypeScript · Docker",
     des: "Verifiable infrastructure for AI guardrails: every refusal or edit carries a signed record of which rule applied, who wrote it and which version ran, so anyone can audit it.",
     img: "https://images.unsplash.com/photo-1772005043749-4264ab66dd7e?q=80&w=800&auto=format&fit=crop",
     iconLists: ["/icp.png", "/re.svg", "/tail.svg", "/nodejs.svg"],
@@ -106,6 +114,8 @@ export const projects = [
   {
     id: 3,
     title: "LearnMate AI",
+    year: "2023",
+    meta: "React · AWS Lambda · OpenAI · Docker",
     des: "AI-powered learning platform designed to empower students from diverse backgrounds and learning abilities.",
     img: "https://images.unsplash.com/photo-1767917120465-958510143c16?q=80&w=800&auto=format&fit=crop",
     iconLists: ["/re.svg", "/tail.svg", "/dock.svg", "/cloud.svg", "/lambda.svg", "/gpt.svg"],
@@ -114,6 +124,8 @@ export const projects = [
   {
     id: 5,
     title: "Oracle Aggregator",
+    year: "2024",
+    meta: "Chainlink · Pyth · React · Tailwind",
     des: "Web-based Oracle Aggregator Dashboard displaying real-time cryptocurrency price data from Chainlink and Pyth.",
     img: "https://images.unsplash.com/photo-1684837680781-a834ecacd9cb?q=80&w=800&auto=format&fit=crop",
     iconLists: ["/re.svg", "/tail.svg", "/bitcoin.svg", "/solana.svg", "/coinbase.svg"],
